@@ -1,0 +1,10 @@
+title       = "encode"
+baseURL     = "https://encode-cli.tamnd.com/"
+description = "A command line for encode."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/encode-cli"
